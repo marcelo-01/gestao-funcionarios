@@ -1,0 +1,30 @@
+*ADICIONAR NOVOS USUÁRIOS*
+1º Cenário: Usuário cadastra usuário que não existe no sistema:
+    Sistema deve retornar código 201 Created, e salvar o usuário no banco de dados
+
+2º Cenário: Usuário cadastra usuário que já existe no sistema:
+    Sistema deve retornar código 409 Conflict, informar que já existe o usuário cadastrado, e não salvar no banco de dados
+
+
+*OBTER DETALHES DE FUNCIONÁRIOS*
+1º Cenário: Usuário passa um id válido:
+    Sistema deve retornar código 200 OK, e apresentar todos os dados do usuário.
+
+2º Cenário: Usuário passa um id que não existe:
+    Sistema deve retornar código 404 Not Found, e informar que o usuário com o id não existe.
+
+
+*ATUALIZAR DETALHER DE FUNCIONÁRIOS EXISTENTES*
+1º Cenário: Usuário passa um id válido:
+    Sistema deve retornar código 200 OK.
+
+2º Cenário: Usuário passa um id que não existe:
+    Sistema deve retornar código 404 Not Found, e informar que o usuário com o id não existe.
+
+
+*DELETAR FUNCIONÁRIO EXISTENTE*
+1º Cenário: Usuário passa um id válido:
+    Sistema deve retornar código 200 OK.
+
+2º Cenário: Usuário passa um id que não existe:
+    Sistema deve retornar código 404 Not Found, e informar que o usuário com o id não existe.
